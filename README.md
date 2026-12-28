@@ -3,13 +3,9 @@
 **Developer yang gemar membangun aplikasi web, bot, dan eksperimen AI.**
 Mahasiswa di Universitas KH. A. Wahab Hasbullah, Jombang 🇮🇩
 
-```js
-const fauzi = {
-  role: "Student Developer",
-  fokus: ["Web App", "AI Tools", "Bot", "Realtime Voice"],
-  belajarLewat: "membuat, mencoba, memperbaiki",
-};
-```
+- 💻 **Peran:** Student Developer
+- 🎯 **Fokus:** Web App, AI Tools, Bot, Realtime Voice
+- 📚 **Cara belajar:** membuat, mencoba, memperbaiki
 
 ## 🛠️ Tech Stack
 
